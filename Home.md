@@ -19,5 +19,7 @@ Welcome to the FCBench wiki!
 ![roofline_GPU](https://user-images.githubusercontent.com/130711868/232258448-3ca8de9b-266c-416a-8ecb-c9871f3ff000.png)
 * Evaluate and Compare: Compression Ratios Result
 ![fcb-comp-ratio](https://github.com/papersub2023/FCBench/assets/130711868/26e96787-7432-42e3-aaa1-9753a57d8855)
+* Evaluate and Compare: Compression Throughputs Result
+![fcb-comp-throughput](https://github.com/papersub2023/FCBench/assets/130711868/2b8950d4-0091-4d03-bc08-96be33ab07ae)
 
 
