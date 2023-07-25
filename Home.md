@@ -17,5 +17,7 @@ Welcome to the FCBench wiki!
 ![roofline_CPU](https://user-images.githubusercontent.com/130711868/232258440-62220371-4f97-417a-9b8e-acec994bfd34.png)
 * Roofline model of GPU-based methods
 ![roofline_GPU](https://user-images.githubusercontent.com/130711868/232258448-3ca8de9b-266c-416a-8ecb-c9871f3ff000.png)
+* Evaluate and Compare: Compression Ratios Result
+![fcb-comp-ratio](https://github.com/papersub2023/FCBench/assets/130711868/26e96787-7432-42e3-aaa1-9753a57d8855)
 
 
