@@ -13,10 +13,10 @@
 <img src="https://user-images.githubusercontent.com/130711868/232258398-25c13e56-6f33-401b-9f71-b43f05a02c00.png" width="500" height="400">
 
 ### Decompression throughput
-<img src="https://github.com/papersub2023/FCBench/files/13915148/Decompression_thr_per_method.pdf" width="500" height="300">
+<img src="https://github.com/papersub2023/FCBench/assets/130711868/855b098c-247e-4338-b914-baf001583e6b" width="500" height="300">
 
 ### Decompression throughput Nemenyi
-<img src="https://user-images.githubusercontent.com/130711868/232258407-fe89022b-641e-4605-913f-6cc113aea4e0.png" width="500" height="300">
+<img src="https://user-images.githubusercontent.com/130711868/232258407-fe89022b-641e-4605-913f-6cc113aea4e0.png" width="500" height="400">
 
 ### Difference of compression and decompression throughput
 <img src="https://user-images.githubusercontent.com/130711868/232258423-317a31ec-eaba-405b-bc8c-f85984306899.png" width="500" height="300">
