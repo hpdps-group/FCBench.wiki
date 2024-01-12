@@ -14,7 +14,7 @@ Welcome to the FCBench wiki!
 * Difference of compression and decompression throughput
 ![diff_thr](https://user-images.githubusercontent.com/130711868/232258423-317a31ec-eaba-405b-bc8c-f85984306899.png)
 * Compress Ratio CD-diagram
-![cr_cd](https://github.com/papersub2023/FCBench/files/13915152/cr_CD_Diagram.pdf)
+![cr_cd](https://github.com/papersub2023/FCBench/files/13915184/cr_CD_Diagram.pdf)
 
 * Roofline model of CPU-based methods
 ![roofline_CPU](https://user-images.githubusercontent.com/130711868/232258440-62220371-4f97-417a-9b8e-acec994bfd34.png)
