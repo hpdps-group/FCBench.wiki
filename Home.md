@@ -2,21 +2,11 @@
 ### Compression ratios
 <img src="https://user-images.githubusercontent.com/130711868/232258352-fbf11c8d-cb80-4a7f-a7c4-a3881eaa0600.png" width="500" height="300">
 
-### Compression ratios Nemenyi Test
-<img src="https://user-images.githubusercontent.com/130711868/232258373-fc4b408d-2dda-4895-b49d-89cf6c80538f.png" width="500" height="390"> 
-
-
 ### Compression throughput
 <img src="https://github.com/papersub2023/FCBench/assets/130711868/3bd24797-5a3d-46ed-a4f6-254bd1cc706e" width="500" height="300">
 
-### Compression throughput Nemenyi
-<img src="https://user-images.githubusercontent.com/130711868/232258398-25c13e56-6f33-401b-9f71-b43f05a02c00.png" width="500" height="390">
-
 ### Decompression throughput
 <img src="https://github.com/papersub2023/FCBench/assets/130711868/855b098c-247e-4338-b914-baf001583e6b" width="500" height="300">
-
-### Decompression throughput Nemenyi
-<img src="https://user-images.githubusercontent.com/130711868/232258407-fe89022b-641e-4605-913f-6cc113aea4e0.png" width="500" height="390">
 
 ### Difference of compression and decompression throughput
 <img src="https://user-images.githubusercontent.com/130711868/232258423-317a31ec-eaba-405b-bc8c-f85984306899.png" width="500" height="300">
