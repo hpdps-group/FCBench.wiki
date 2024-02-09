@@ -8,9 +8,6 @@
 ### Decompression throughput
 <img src="https://github.com/papersub2023/FCBench/assets/130711868/855b098c-247e-4338-b914-baf001583e6b" width="500" height="300">
 
-### Difference of compression and decompression throughput
-<img src="https://user-images.githubusercontent.com/130711868/232258423-317a31ec-eaba-405b-bc8c-f85984306899.png" width="500" height="300">
-
 ### Compress Ratio CD-diagram
 <img src="https://github.com/papersub2023/FCBench/assets/130711868/af2dfc83-88d2-49d7-b665-2783b1b0f46e" width="500" height="150">
 
